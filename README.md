@@ -43,6 +43,10 @@ requirements.txt
 data/         Local course CSVs
 ```
 
+## Heart disease preprocessing
+
+The notebook treats zero resting blood pressure and cholesterol measurements as missing. It flags outliers in five continuous features using an absolute Z-score greater than 3, then fills the remaining missing measurements with medians from the retained rows. It one-hot encodes the five categorical predictors and keeps the target separate. These steps demonstrate preprocessing on the full dataset. Classifier evaluation will fit learned preprocessing within each training fold.
+
 ## Assignment questions
 
 | Part | Question | Topic |
