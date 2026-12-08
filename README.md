@@ -1,0 +1,55 @@
+# CSCN8000 Assignment 3
+
+**Course:** CSCN8000 - Artificial Intelligence Algorithms and Mathematics
+
+**Student:** Sukhchain Singh
+
+**College:** Conestoga College
+
+This assignment explores supervised and unsupervised machine learning techniques using three datasets. The main objectives are to classify heart disease, identify association rules from transaction data, and group Iris flowers using clustering algorithms.
+
+## Datasets
+
+| Dataset | Local path or access | Purpose and source |
+| --- | --- | --- |
+| Heart disease | `data/heart.csv` | Patient measurements and a heart disease target for classification. [Heart Failure Prediction Dataset on Kaggle](https://www.kaggle.com/fedesoriano/heart-failure-prediction) |
+| Apriori transactions | `data/apriori_dataset.csv` | Products grouped by transaction, provided through the course resources. |
+| Iris | `sklearn.datasets.load_iris` | Flower measurements for clustering in Part B. Available through scikit-learn. |
+
+The two CSV files are provided separately through course resources. After cloning, create `data/` if it does not exist and place both original CSVs there before running the notebook.
+
+## Setup and execution
+
+Use Python 3.11. From a terminal with Conda available, run these commands from the repository root. If `cscn8000-a3` already exists, skip the first command.
+
+```sh
+conda create -n cscn8000-a3 python=3.11 pip
+conda run -n cscn8000-a3 python -s -m pip install -r requirements.txt
+conda run -n cscn8000-a3 python -s -m ipykernel install --user --name cscn8000-a3 --display-name "CSCN8000 Assignment 3 (Python 3.11)" --env PYTHONNOUSERSITE 1
+conda run --no-capture-output -n cscn8000-a3 python -s -m jupyterlab
+```
+
+If Conda is unavailable by name in PowerShell, invoke the installed `conda.exe` by full path with the PowerShell call operator (`&`).
+
+Open `Sukhchain_Singh_Assignment_3.ipynb`, select **CSCN8000 Assignment 3 (Python 3.11)**, and choose **Run All Cells**. If a CSV is missing, the notebook stops with an error that identifies the required path.
+
+## Repository structure
+
+```text
+Sukhchain_Singh_Assignment_3.ipynb
+README.md
+requirements.txt
+.gitignore
+data/         Local course CSVs
+```
+
+## Assignment questions
+
+| Part | Question | Topic |
+| --- | --- | --- |
+| A | 1 | Data preprocessing and outlier removal |
+| A | 2 | Categorical feature encoding |
+| A | 3 | Classification and bagging |
+| A | 4 | Apriori association rule mining |
+| B | 5 | K-means clustering |
+| B | 6 | Hierarchical clustering |
