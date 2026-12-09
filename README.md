@@ -37,6 +37,7 @@ Open `Sukhchain_Singh_Assignment_3.ipynb`, select **CSCN8000 Assignment 3 (Pytho
 
 ```text
 Sukhchain_Singh_Assignment_3.ipynb
+Sukhchain_Singh_Assignment_3.html
 README.md
 requirements.txt
 .gitignore
@@ -65,6 +66,27 @@ I selected Bagged Random Forest because it had the highest mean cross-validation
 I used Apriori through `apyori` to analyze 2,000 shopping transactions. I selected a minimum support of 1%, minimum confidence of 20%, and a lift threshold of 1.0. I kept rules with lift strictly above 1 and ranked them in descending order of lift.
 
 The strongest rule was **bread, green grapes → butter**, with **1.55% support**, **40.79% confidence**, and **2.2787 lift**.
+
+## Iris clustering
+
+I used petal length and width in centimetres for all 150 flowers. The K-Means elbow supported three groups, with final inertia of **31.3714**. Ward hierarchical clustering also produced three groups at a dendrogram cut height of **7.6011**. The agglomerative assignments matched the dendrogram cut.
+
+| Group by increasing mean petal length | K-Means flowers | Agglomerative flowers |
+| --- | ---: | ---: |
+| Small petals | 50 | 50 |
+| Medium petals | 52 | 46 |
+| Large petals | 48 | 54 |
+
+## Main findings
+
+Bagged Random Forest had the highest heart disease cross-validation accuracy at **86.71%**. The strongest shopping rule linked bread and green grapes to butter. Both Iris methods found the same small-petal group, while Ward assigned six flowers to the large-petal group that K-Means assigned to the medium group.
+
+## Deliverables
+
+- [Executed Jupyter notebook](Sukhchain_Singh_Assignment_3.ipynb)
+- [HTML export](Sukhchain_Singh_Assignment_3.html)
+
+Download the HTML file and open it in a browser to review the code, tables, and embedded charts. The export loads MathJax from a CDN for typeset equations.
 
 ## Assignment questions
 
