@@ -45,7 +45,20 @@ data/         Local course CSVs
 
 ## Heart disease preprocessing
 
-The notebook treats zero resting blood pressure and cholesterol measurements as missing. It flags outliers in five continuous features using an absolute Z-score greater than 3, then fills the remaining missing measurements with medians from the retained rows. It one-hot encodes the five categorical predictors and keeps the target separate. These steps demonstrate preprocessing on the full dataset. Classifier evaluation will fit learned preprocessing within each training fold.
+The notebook treats zero resting blood pressure and cholesterol measurements as missing. It flags outliers in five continuous features using an absolute Z-score greater than 3, then fills the remaining missing measurements with medians from the retained rows. It one-hot encodes the five categorical predictors and keeps the target separate. These steps demonstrate preprocessing on the full dataset.
+
+## Heart disease classification
+
+I compared four models using accuracy on the same five stratified validation folds. I removed outliers only from the training rows and fitted each preprocessing pipeline on the retained training data. All validation observations were kept.
+
+| Model | Mean accuracy |
+| --- | ---: |
+| Logistic Regression | 86.17% |
+| Bagged Logistic Regression | 86.28% |
+| Random Forest | 86.49% |
+| Bagged Random Forest | 86.71% |
+
+I selected Bagged Random Forest because it had the highest mean cross-validation accuracy.
 
 ## Assignment questions
 
