@@ -60,6 +60,12 @@ I compared four models using accuracy on the same five stratified validation fol
 
 I selected Bagged Random Forest because it had the highest mean cross-validation accuracy.
 
+## Association rule mining
+
+I used Apriori through `apyori` to analyze 2,000 shopping transactions. I selected a minimum support of 1%, minimum confidence of 20%, and a lift threshold of 1.0. I kept rules with lift strictly above 1 and ranked them in descending order of lift.
+
+The strongest rule was **bread, green grapes → butter**, with **1.55% support**, **40.79% confidence**, and **2.2787 lift**.
+
 ## Assignment questions
 
 | Part | Question | Topic |
